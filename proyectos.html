@@ -340,22 +340,41 @@
                     </div>
                 </article>
 
-                <!-- ===== TARJETA: PRÓXIMAMENTE ===== -->
+                <!-- ===== TARJETA: APEX BARBER STUDIO ===== -->
                 <article
-                    class="group glass rounded-2xl border border-white/5 transition-all duration-300 overflow-hidden opacity-50">
-                    <div class="relative overflow-hidden aspect-[16/10] bg-white/5 flex items-center justify-center">
-                        <svg class="w-12 h-12 text-white/10" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1"
-                                d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10" />
-                        </svg>
+                    class="project-card group glass rounded-2xl border border-white/5 hover:border-amber-500/20 transition-all duration-300 overflow-hidden cursor-pointer"
+                    data-project="apexbarber">
+                    <!-- Imagen -->
+                    <div class="relative overflow-hidden aspect-[16/10]">
+                        <img src="img/APEX-BARBER.png" alt="Apex Barber Studio"
+                            class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-noir/80 via-transparent to-transparent">
+                        </div>
+                        <!-- Badge -->
+                        <span
+                            class="absolute top-3 left-3 px-2.5 py-1 text-[10px] font-mono font-medium uppercase tracking-wider rounded-md bg-amber-500/10 border border-amber-500/20 text-amber-400">
+                            Plataforma de Barbería
+                        </span>
                     </div>
+                    <!-- Contenido -->
                     <div class="p-5">
-                        <h3 class="font-display font-bold text-white/40 text-lg mb-1.5 tracking-tight">
-                            Próximamente
+                        <h3 class="font-display font-bold text-white/90 text-lg mb-1.5 tracking-tight">
+                            Apex <span class="text-amber-400">Barber Studio</span>
                         </h3>
-                        <p class="text-sm text-white/20 leading-relaxed">
-                            Nuevo proyecto en desarrollo.
+                        <p class="text-sm text-white/40 leading-relaxed line-clamp-2 mb-4"
+                            data-translate="project5_short">
+                            Barbería digital en Bogotá con reservas sin cruces, panel admin, ingresos diarios y pedidos por WhatsApp.
                         </p>
+                        <button type="button"
+                            class="open-project-btn inline-flex items-center gap-2 text-sm font-medium text-amber-400 hover:text-amber-300 transition-colors duration-300 group/btn"
+                            data-translate="project_view">
+                            Ver Proyecto
+                            <svg class="w-4 h-4 group-hover/btn:translate-x-1 transition-transform duration-300"
+                                fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                            </svg>
+                        </button>
                     </div>
                 </article>
 
@@ -711,6 +730,33 @@
                             en: ['Powerful, high-resolution immersive sound', 'LED & neon lighting with DMX', 'Subwoofers and deep bass', 'Console & DJ booth — The Tasmanian Devil']
                         },
                         demo: 'https://willbestsound.netlify.app/'
+                    },
+                    apexbarber: {
+                        img1: 'img/APEX-BARBER.png',
+                        img2: 'https://ape-barber.netlify.app/images/barber-mateo.jpg',
+                        category: { es: 'Plataforma de Barbería', en: 'Barbershop Platform' },
+                        name: 'Apex <span class="text-amber-400">Barber Studio</span>',
+                        colors: {
+                            header: 'bg-amber-500/10',
+                            headerIcon: 'text-amber-400',
+                            sectionTitle: 'text-amber-400',
+                            checkmark: 'bg-amber-500/10',
+                            checkIcon: 'text-amber-400',
+                            btn: 'bg-gradient-to-r from-amber-500 to-amber-600 text-noir shadow-amber-500/20'
+                        },
+                        purpose: {
+                            es: 'Apex Barber Studio nace para digitalizar la agenda de una barbería en Bogotá y eliminar los cruces de horarios. El objetivo es que cada cliente reserve en menos de un minuto, mientras el equipo administra citas, bloquea disponibilidad, calcula ingresos diarios y mantiene su catálogo y galería siempre actualizados desde un panel seguro.',
+                            en: 'Apex Barber Studio was built to digitize the scheduling of a barbershop in Bogotá and eliminate double bookings. The goal is to let every client book in under a minute while the team manages appointments, blocks availability, calculates daily revenue, and keeps its catalog and gallery up to date from a secure admin panel.'
+                        },
+                        description: {
+                            es: 'Plataforma full-stack con estética oscura y dorada, desarrollada con React, Vite, Tailwind CSS y Supabase, y desplegada en Netlify. Incluye reserva de citas con validación de disponibilidad, autenticación para el panel administrativo, cálculo automático de ingresos diarios, galería de cortes en foto y video, catálogo de productos con pedido directo por WhatsApp y un mapa interactivo de la ubicación en Bogotá.',
+                            en: 'Full-stack platform with a dark and gold aesthetic, built with React, Vite, Tailwind CSS and Supabase, and deployed on Netlify. It includes appointment booking with availability validation, authentication for the admin panel, automatic daily revenue calculation, a photo and video haircut gallery, a product catalog with direct WhatsApp ordering, and an interactive map of the Bogotá location.'
+                        },
+                        features: {
+                            es: ['Reserva de citas sin cruces de horarios', 'Panel administrativo con autenticación', 'Ingresos diarios y galería multimedia', 'Pedidos por WhatsApp y mapa interactivo'],
+                            en: ['Conflict-free appointment booking', 'Admin panel with authentication', 'Daily revenue and multimedia gallery', 'WhatsApp orders and interactive map']
+                        },
+                        demo: 'https://ape-barber.netlify.app/'
                     }
                 };
 
@@ -724,6 +770,7 @@
                         project2_short: 'Plataforma de rehabilitación con diseño paramétrico 3D y asistente de IA emocional.',
                         project3_short: 'Portal inmobiliario de lujo con experiencia visual inmersiva y navegación fluida.',
                         project4_short: 'Sonido potente con luces LED DMX para fiestas, quinceañeros, casetas y eventos en Barranquilla.',
+                        project5_short: 'Barbería digital en Bogotá con reservas sin cruces, panel admin, ingresos diarios y pedidos por WhatsApp.',
                         project_view: 'Ver Proyecto',
                         modal_title: 'Detalles',
                         modal_purpose: 'Propósito',
@@ -742,6 +789,7 @@
                         project2_short: 'Rehabilitation platform with 3D parametric design and emotional AI assistant.',
                         project3_short: 'Luxury real estate portal with immersive visual experience and fluid navigation.',
                         project4_short: 'Powerful sound with LED & DMX lighting for parties, quinceañeras, kiosks and events in Barranquilla.',
+                        project5_short: 'Barbershop platform in Bogotá with conflict-free booking, admin panel, daily revenue and WhatsApp orders.',
                         project_view: 'View Project',
                         modal_title: 'Details',
                         modal_purpose: 'Purpose',
